@@ -3,46 +3,46 @@
 # ===== ESPN =====
 
 #EXTINF:-1 tvg-name="ESPN HD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="⚽ ESPN",ESPN HD
-http://45.173.231.22:8000/play/a06y/index.m3u8
+http://181.78.21.38:8000/play/a0cp/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN Opcion 3" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="⚽ ESPN",ESPN Opcion 3
 http://45.188.229.33:8000/play/a1jj/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 2 HD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="⚽ ESPN",ESPN 2 HD
-http://45.173.231.22:8000/play/a08a/index.m3u8
+http://181.205.205.170:8001/play/a0tg
 
 #EXTINF:-1 tvg-name="ESPN 2 HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="⚽ ESPN",ESPN 2 HD Opcion 1
-http://45.173.231.22:8000/play/a06p/index.m3u8
+http://181.205.205.170:8001/play/a0tg/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 3 HD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="⚽ ESPN",ESPN 3 HD
-http://45.173.231.22:8000/play/a02k/index.m3u8
+http://181.78.8.199:8000/play/a0b3/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 3 HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="⚽ ESPN",ESPN 3 HD Opcion 1
-http://45.173.231.22:8000/play/a08n/index.m3u8
+http://192.141.98.91:8000/play/a1ox/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 4 HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="⚽ ESPN",ESPN 4 HD Opcion 1
-http://45.173.231.22:8000/play/a06a/index.m3u8
+http://170.247.204.9:8000/play/a021/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 5" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-5-lam.png" group-title="⚽ ESPN",ESPN 5
-http://45.173.231.22:8000/play/a0a4/index.m3u8
+http://45.191.100.217:9800/play/a0bs/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 5 HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-5-lam.png" group-title="⚽ ESPN",ESPN 5 HD Opcion 1
-http://45.173.231.22:8000/play/a08b/index.m3u8
+http://192.141.98.91:8000/play/a1om/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 5 HD Opcion 2" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-5-lam.png" group-title="⚽ ESPN",ESPN 5 HD Opcion 2
-http://45.173.231.22:8000/play/a02e/index.m3u8
+http://170.247.204.9:8000/play/a0a8/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 6 HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-6-lam.png" group-title="⚽ ESPN",ESPN 6 HD Opcion 1
-http://45.173.231.22:8000/play/a028/index.m3u8
+http://170.247.204.9:8000/play/a0a0/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 7" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-7-lam.png" group-title="⚽ ESPN",ESPN 7
-http://45.173.231.22:8000/play/a0cn/index.m3u8
+http://190.119.143.218:8000/play/a0ib/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 7 HD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-7-lam.png" group-title="⚽ ESPN",ESPN 7 HD
-http://45.173.231.22:8000/play/a062/index.m3u8
+http://45.191.100.217:9800/play/a0g6/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN Premium HD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-premium-lam.png" group-title="⚽ ESPN",ESPN Premium HD
-http://45.173.231.22:8000/play/a072/index.m3u8
+http://38.56.111.14:8000/play/a01m/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN Premium HD Opcion 1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-premium-lam.png" group-title="⚽ ESPN",ESPN Premium HD Opcion 1
 http://45.188.229.33:8000/play/a1di/index.m3u8
