@@ -124,7 +124,7 @@ http://45.188.229.33:8000/play/a1dh/index.m3u8
 # ===== OTROS DEPORTES =====
 
 #EXTINF:-1 tvg-name="TNT Sports Premium HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/TNT_Sports_Premium_%28Argentina%29.png" group-title="⚽ OTROS DEPORTES",TNT Sports Premium HD
-http://45.188.229.33:8000/play/a137/index.m3u8
+http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
 
 #EXTINF:-1 tvg-name="La Liga" tvg-logo="" group-title="⚽ OTROS DEPORTES",La Liga
 http://190.61.101.11:7050/play/a04g/index.m3u8?hls
@@ -138,5 +138,3 @@ http://190.61.101.11:7050/play/a04m/index.m3u8?hls
 #EXTINF:-1 tvg-name="Azteca Deportes" tvg-logo="" group-title="⚽ OTROS DEPORTES",Azteca Deportes
 http://190.61.101.11:7050/play/a08l/index.m3u8?hls
 
-‎#EXTINF:-1 tvg-name="TNT Sports Premium Arg HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="⚽ OTROS DEPORTES",TNT Sports Premium Arg HD
-http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
