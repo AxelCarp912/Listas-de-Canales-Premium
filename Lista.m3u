@@ -138,5 +138,5 @@ http://190.61.101.11:7050/play/a04m/index.m3u8?hls
 #EXTINF:-1 tvg-name="Azteca Deportes" tvg-logo="" group-title="⚽ OTROS DEPORTES",Azteca Deportes
 http://190.61.101.11:7050/play/a08l/index.m3u8?hls
 
-‎#EXTINF:-1 tvg-id="TNT Sports Premium Arg HD" tvg-name="TNT Sports Premium Arg HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="⚽ OTROS DEPORTES",TNT Sports Premium Arg HD
+‎#EXTINF:-1 tvg-name="TNT Sports Premium Arg HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="⚽ OTROS DEPORTES",TNT Sports Premium Arg HD
 http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
